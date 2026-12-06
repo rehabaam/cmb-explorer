@@ -2,8 +2,24 @@
 name = "cmbexplorer"
 version = "0.1.0"
 description = "Planck CMB TT power spectrum: download, plot, fit LCDM, explore parameter dependence"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ahmad Samra", email = "rehabaam@gmail.com" }]
+keywords = ["cosmology", "CMB", "Planck", "power spectrum", "CAMB", "LCDM"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Astronomy",
+  "Topic :: Scientific/Engineering :: Physics",
+]
 requires-python = ">=3.10"
 dependencies = ["numpy", "scipy", "matplotlib", "camb"]
+
+[project.urls]
+Homepage = "https://github.com/rehabaam/cmb-explorer"
+Issues = "https://github.com/rehabaam/cmb-explorer/issues"
 
 [project.optional-dependencies]
 dev = ["pytest"]

@@ -79,3 +79,7 @@ the best-fit H0 and Ωm sit off the Planck values together (geometric degeneracy
 
 Planck Collaboration, *Planck 2018 results. I & V*, A&A 641 (2020). Files from the Planck Legacy
 Archive mirror at IRSA: `irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
