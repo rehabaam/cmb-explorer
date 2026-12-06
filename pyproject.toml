@@ -1,0 +1,22 @@
+[project]
+name = "cmbexplorer"
+version = "0.1.0"
+description = "Planck CMB TT power spectrum: download, plot, fit LCDM, explore parameter dependence"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "camb"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cmbexplorer = "cmbexplorer.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

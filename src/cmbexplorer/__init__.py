@@ -1,0 +1,1 @@
+"""CMB power spectrum explorer."""
